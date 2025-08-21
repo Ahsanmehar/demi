@@ -1,0 +1,4 @@
+{
+  "installCommand": "rm -rf node_modules package-lock.json && npm install --no-optional=false --force",
+  "buildCommand": "npm run build"
+}
